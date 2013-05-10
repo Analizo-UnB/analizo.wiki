@@ -1,0 +1,14 @@
+There is dependencies missing on the development-setup.sh for Ubuntu.
+
+Do the following steps:
+
+run:
+development-setup.sh
+
+install: 
+apt-get install libzmq1 libzmq-dev uuid-dev libterm-progressbar-perl libmojolicious-perl libfile-homedir-perl libchi-driver-memcached-perl
+
+also, install (via CPAN):
+cpan> install ZeroMQ
+cpan> install File::Share
+
