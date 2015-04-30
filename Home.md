@@ -16,7 +16,7 @@ Semana 01
 Semana 02
 - Escrever alguns métodos para o parser manual da árvore sintática gerada pelo clang
 
-Sprint 2
+Sprint 3
 
 Commits individuais
 
